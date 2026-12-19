@@ -1,15 +1,11 @@
 {
-  "lastUpdated": "2026-12-19T07:28:20.184Z",
+  "lastUpdated": "2026-12-19T13:51:18.229Z",
   "profileLabel": "Cybersecurity — Saudi Arabia",
   "totals": {
-    "total": 1,
+    "total": 0,
     "new24h": 0,
-    "byPublisher": {
-      "decentrajobs.com": 1
-    },
-    "bySource": {
-      "Jooble": 1
-    }
+    "byPublisher": {},
+    "bySource": {}
   },
   "queries": [
     "cyber security",
@@ -23,12 +19,12 @@
   ],
   "sources": {
     "jsearch": {
-      "lastRun": "2026-12-19T07:28:20.184Z",
+      "lastRun": "2026-12-19T13:51:18.229Z",
       "lastCount": 0,
       "ok": true
     },
     "jooble": {
-      "lastRun": "2026-12-19T07:28:20.184Z",
+      "lastRun": "2026-12-19T13:51:18.229Z",
       "lastCount": 4,
       "ok": true
     }
